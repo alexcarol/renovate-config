@@ -60,7 +60,10 @@
       "matchPackageNames": [
         "eslint**",
         "@eslint/**",
+        "@*/eslint-plugin**",
+        "@*/eslint-config**",
         "typescript-eslint",
+        "@typescript-eslint/**",
         "globals",
         "stylelint",
         "stylelint-config-standard",
@@ -78,6 +81,22 @@
       ],
       "matchUpdateTypes": ["minor", "patch"],
       "automerge": true
+    },
+    {
+      "description": "Group ESLint ecosystem major updates (core, plugins, configs) into one PR, without automerge",
+      "groupName": "dev-tooling (major)",
+      "groupSlug": "dev-tooling-major",
+      "matchDepTypes": ["devDependencies"],
+      "matchPackageNames": [
+        "eslint**",
+        "@eslint/**",
+        "@*/eslint-plugin**",
+        "@*/eslint-config**",
+        "typescript-eslint",
+        "@typescript-eslint/**"
+      ],
+      "matchUpdateTypes": ["major"],
+      "automerge": false
     }
   ]
 }

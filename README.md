@@ -27,6 +27,7 @@ Each repo needs a `renovate.json` that extends this preset:
 | GitHub Actions grouping | Every GitHub Actions update (major, minor, patch, digest) lands in one `GitHub Actions` PR |
 | Cloudflare grouping | Groups `wrangler` updates into a single PR |
 | Dev tooling automerge | Auto-merges minor/patch updates for ESLint, Stylelint, Karma, and Jasmine packages |
+| ESLint majors grouping | Groups major updates to ESLint core, plugins and configs (including scoped ones like `@stylistic/eslint-plugin`) into one `dev-tooling (major)` PR, never automerged |
 
 ## Adding Repo-Specific Rules
 
