@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:best-practices", "packages:stylelint", "group:allNonMajor"],
+  "extends": ["config:best-practices", "group:stylelint", "group:allNonMajor"],
   "platformAutomerge": false,
   "lockFileMaintenance": {
     "enabled": true
