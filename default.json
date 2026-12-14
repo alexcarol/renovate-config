@@ -1,10 +1,9 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:best-practices", "packages:stylelint", "group:allNonMajor", "schedule:weekly"],
+  "extends": ["config:best-practices", "packages:stylelint", "group:allNonMajor"],
   "platformAutomerge": false,
   "lockFileMaintenance": {
-    "enabled": true,
-    "schedule": ["* 0-3 1 * *"]
+    "enabled": true
   },
   "customDatasources": {
     "cloudflare-compatibility-date": {
@@ -29,29 +28,8 @@
   ],
   "packageRules": [
     {
-      "description": "Fold digest and pin updates into the non-major group",
-      "matchUpdateTypes": ["digest", "pin", "pinDigest"],
-      "groupName": "all non-major dependencies",
-      "groupSlug": "all-minor-patch"
-    },
-    {
-      "description": "Group all major updates into a single PR (never automerge)",
-      "matchUpdateTypes": ["major"],
-      "groupName": "all major dependencies",
-      "groupSlug": "all",
-      "automerge": false
-    },
-    {
-      "description": "Group every GitHub Actions update (major, minor, patch, digest) into a single PR",
-      "matchManagers": ["github-actions"],
-      "groupName": "GitHub Actions",
-      "groupSlug": "github-actions",
-      "separateMajorMinor": false
-    },
-    {
       "description": "Update Cloudflare Workers compatibility_date monthly (never automerge)",
       "matchDepNames": ["cloudflare/workerd"],
-      "groupName": "cloudflare compatibility date",
       "automerge": false,
       "schedule": ["on the first day of the month"]
     },
@@ -62,6 +40,18 @@
       "matchUpdateTypes": ["minor", "patch"],
       "automerge": true,
       "schedule": ["on the first day of the month"]
+    },
+    {
+      "description": "Never automerge major updates",
+      "matchUpdateTypes": ["major"],
+      "automerge": false
+    },
+    {
+      "description": "Group every GitHub Actions update (major, minor, patch, digest) into a single PR",
+      "matchManagers": ["github-actions"],
+      "groupName": "GitHub Actions",
+      "groupSlug": "github-actions",
+      "separateMajorMinor": false
     },
     {
       "description": "Group and automerge pure dev tooling (linting, testing) for minor/patch",

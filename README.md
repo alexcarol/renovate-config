@@ -23,15 +23,10 @@ Each repo needs a `renovate.json` that extends this preset:
 |------|-------------|
 | `config:best-practices` | Renovate's recommended base configuration |
 | `packages:stylelint` | Stylelint ecosystem awareness |
-| Weekly schedule | Renovate only opens/updates PRs early Monday morning (security fixes are exempt) |
-| Non-major grouping | All minor, patch, digest and pin updates land in one `all non-major dependencies` PR |
-| Major grouping | All major updates land in one `all major dependencies` PR (never automerged) |
+| Lock file maintenance | Periodic lock file refresh PRs |
 | GitHub Actions grouping | Every GitHub Actions update (major, minor, patch, digest) lands in one `GitHub Actions` PR |
-| Lock file maintenance | Monthly lock file refresh PR |
-| Cloudflare grouping | Groups `wrangler` updates into a single PR; `compatibility_date` gets its own monthly PR |
+| Cloudflare grouping | Groups `wrangler` updates into a single PR |
 | Dev tooling automerge | Auto-merges minor/patch updates for ESLint, Stylelint, Karma, and Jasmine packages |
-
-Net effect: a repo sees at most a handful of Renovate PRs at a time (non-major, major, GitHub Actions, dev tooling, Cloudflare, lock file maintenance) instead of one PR per dependency.
 
 ## Adding Repo-Specific Rules
 
