@@ -47,6 +47,13 @@
       "automerge": false
     },
     {
+      "description": "Group every GitHub Actions update (major, minor, patch, digest) into a single PR",
+      "matchManagers": ["github-actions"],
+      "groupName": "GitHub Actions",
+      "groupSlug": "github-actions",
+      "separateMajorMinor": false
+    },
+    {
       "description": "Group and automerge pure dev tooling (linting, testing) for minor/patch",
       "groupName": "dev-tooling",
       "matchDepTypes": ["devDependencies"],

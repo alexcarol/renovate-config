@@ -24,6 +24,7 @@ Each repo needs a `renovate.json` that extends this preset:
 | `config:best-practices` | Renovate's recommended base configuration |
 | `packages:stylelint` | Stylelint ecosystem awareness |
 | Lock file maintenance | Periodic lock file refresh PRs |
+| GitHub Actions grouping | Every GitHub Actions update (major, minor, patch, digest) lands in one `GitHub Actions` PR |
 | Cloudflare grouping | Groups `wrangler` updates into a single PR |
 | Dev tooling automerge | Auto-merges minor/patch updates for ESLint, Stylelint, Karma, and Jasmine packages |
 
