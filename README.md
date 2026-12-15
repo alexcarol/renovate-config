@@ -23,6 +23,7 @@ Each repo needs a `renovate.json` that extends this preset:
 |------|-------------|
 | `config:best-practices` | Renovate's recommended base configuration |
 | `group:stylelint` | Keeps `stylelint` and its `stylelint-config-*` / plugin packages in one PR, so majors with peer ranges (e.g. `stylelint-config-standard` → `stylelint`) land together instead of failing the lock file update one by one |
+| Stylelint custom syntaxes | Adds `postcss-html`, `postcss-scss` and `postcss-less` to the same `stylelint packages` PR, because stylelint configs declare them as peers (e.g. `stylelint-config-astro` → `postcss-html`) |
 | Lock file maintenance | Periodic lock file refresh PRs |
 | GitHub Actions grouping | Every GitHub Actions update (major, minor, patch, digest) lands in one `GitHub Actions` PR |
 | Cloudflare grouping | Groups `wrangler` updates into a single PR |
