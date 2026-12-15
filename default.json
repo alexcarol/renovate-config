@@ -28,6 +28,13 @@
   ],
   "packageRules": [
     {
+      "description": "Add stylelint custom syntaxes to the group:stylelint PR, since stylelint configs declare them as peers (e.g. stylelint-config-astro -> postcss-html)",
+      "matchPackageNames": ["postcss-html", "postcss-scss", "postcss-less"],
+      "groupName": "stylelint packages",
+      "groupSlug": "stylelint",
+      "separateMajorMinor": false
+    },
+    {
       "description": "Update Cloudflare Workers compatibility_date monthly (never automerge)",
       "matchDepNames": ["cloudflare/workerd"],
       "automerge": false,
