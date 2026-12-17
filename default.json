@@ -104,6 +104,12 @@
       ],
       "matchUpdateTypes": ["major"],
       "automerge": false
+    },
+    {
+      "description": "Raise updates of my own @alexcarol npm packages as soon as they are published, without the 3-day minimumReleaseAge from config:best-practices. Matched by npm scope, which only its owner can publish to, not by source URL, which any package can claim",
+      "matchDatasources": ["npm"],
+      "matchPackageNames": ["@alexcarol/**"],
+      "minimumReleaseAge": null
     }
   ]
 }
