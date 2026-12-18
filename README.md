@@ -26,7 +26,7 @@ Each repo needs a `renovate.json` that extends this preset:
 | Stylelint custom syntaxes | Adds `postcss-html`, `postcss-scss` and `postcss-less` to the same `stylelint packages` PR, because stylelint configs declare them as peers (e.g. `stylelint-config-astro` → `postcss-html`) |
 | Lock file maintenance | Periodic lock file refresh PRs |
 | GitHub Actions grouping | Every GitHub Actions update (major, minor, patch, digest) lands in one `GitHub Actions` PR |
-| Cloudflare grouping | Groups `wrangler` updates into a single PR |
+| Cloudflare grouping | Groups `wrangler` and `@cloudflare/vite-plugin` minor/patch updates into a single monthly PR |
 | Dev tooling automerge | Auto-merges minor/patch updates for ESLint, Stylelint, Karma, and Jasmine packages |
 | Own packages skip release age | `@alexcarol/*` npm packages are raised as soon as they are published, without the 3-day `minimumReleaseAge` from `config:best-practices`. Matched by npm scope, which only its owner can publish to, not by source URL, which any package can claim. This only covers Renovate: a repo whose `.npmrc` sets npm's own `min-release-age` also needs `min-release-age-exclude[]=@alexcarol/*` (npm 11.17+) |
 | ESLint majors grouping | Groups major updates to ESLint core, plugins and configs (including scoped ones like `@stylistic/eslint-plugin`) into one `dev-tooling (major)` PR, never automerged |
