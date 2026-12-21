@@ -8,6 +8,6 @@
   },
   "devDependencies": {
     "husky": "9.1.7",
-    "renovate": "45.41.3"
+    "renovate": "45.43.1"
   }
 }
