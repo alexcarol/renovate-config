@@ -35,7 +35,9 @@
       "separateMajorMinor": false
     },
     {
-      "description": "Update Cloudflare Workers compatibility_date monthly (never automerge)",
+      "description": "Update Cloudflare Workers compatibility_date monthly (never automerge). Needs its own group: inside group:allNonMajor it loses its schedule and blocks automerge for the whole PR, since Renovate only automerges a branch when every update in it allows it",
+      "groupName": "Cloudflare compatibility date",
+      "groupSlug": "cloudflare-compatibility-date",
       "matchDepNames": ["cloudflare/workerd"],
       "automerge": false,
       "schedule": ["on the first day of the month"]
